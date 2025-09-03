@@ -1,0 +1,76 @@
+/* general layout for page */
+
+body {
+  margin: 0;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.heading {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.button {
+  padding: 5px 10px;
+  margin: 30px;
+  align-items: center;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(143, 143, 143);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.button:hover {
+  background-color: rgb(209, 204, 204);
+  box-shadow: 0 0 4px black;
+  transform: scale(1.1);
+}
+
+/* light mode */
+.light {
+  background-color: rgb(242, 238, 238);
+  color: rgb(151, 148, 148);
+}
+/* dark mode */
+.dark {
+  background-color: rgb(49, 49, 49);
+  color: rgb(7, 7, 7);
+}
+/* button to toggle modes */
+.modeButton {
+  padding: 5px 10px;
+  margin: 30px;
+  align-items: center;
+  font-size: 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(143, 143, 143);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.modeButton:hover {
+  background-color: rgb(209, 204, 204);
+  box-shadow: 0 0 4px black;
+  transform: scale(1.1);
+}
+
+/* with media query */
+@media (max-width: 500px) {
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
